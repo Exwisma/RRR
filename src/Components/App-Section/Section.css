@@ -1,0 +1,35 @@
+section{
+    display: flex;
+    align-items: center; 
+     margin-top: 83px;
+     justify-content: space-between;
+}
+.div-section{
+    width: 426px;
+}
+h2{
+    font-family: sans-serif;
+font-weight: 700;
+font-size: 36px;
+}
+p{
+   font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 200%;
+letter-spacing: 0%;
+margin-top: 77px;
+margin-bottom: 89px;
+}
+section button{
+    width: 195px;
+height: 53px;
+border-radius: 40px;
+font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+background-color: #FA8305;
+}
+
